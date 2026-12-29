@@ -1,4 +1,4 @@
-# FORM//FLUX
+
 
 Python code that types itself into animated 3D sculptures (1080x1920, 30 FPS, 15 or 20 s).
 Every character you see is a real character of the code that draws it.
